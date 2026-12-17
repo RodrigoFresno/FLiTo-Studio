@@ -1,0 +1,3 @@
+[submodule "vendor/ml-flito"]
+	path = vendor/ml-flito
+	url = https://github.com/apple-aiml-research/ml-flito.git
